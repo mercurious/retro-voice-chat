@@ -1,5 +1,7 @@
 # Repository Guidelines
 
+Memory: read HANDOFF.md first; record decisions in DECISIONS.md; update both and commit before ending a session (see ~/AGENTS.md § MEMORY).
+
 ## Project Overview
 
 Retro Voice Chat is push-to-talk voice chat with local models on a Retroid Pocket Flip 2 (aarch64, ROCKNIX, CPU only by default). It ships as a ROCKNIX Ports entry. It has four modes: General Chat, Retro Gaming (TRIXY), Enigma Puzzles (ENIGMA) and Voice Zork. The user switches modes with SELECT or by voice. The servers and models come from the sibling project **llamatalk**, pinned in `build/build.sh`. The models are downloaded at install and never committed.
